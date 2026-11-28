@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>RoboBounce - Dancing Robot</title>
+	</head>
+
+	<body>
+
+		<h1>ROBOBOUNCE</h1>
+		<p>The Great Robot Talent Show 🤖</p>
+
+		<!-- SVG ROBOT -->
+		<svg class="robot" viewBox="0 0 300 420" xmlns="http://www.w3.org/2000/svg">
+
+			<g class="bounce">
+
+				<!-- ANTENNA -->
+				<rect x="145" y="15" width="10" height="40" rx="5" fill="#9daec0" />
+
+				<circle class="antenna-light" cx="150" cy="12" r="12" fill="#ffdd33" />
+
+				<!-- LEFT ARM -->
+				<g class="left-arm">
+					<rect x="40" y="160" width="35" height="100" rx="16" fill="#71869b" />
+
+					<ellipse cx="57" cy="265" rx="22" ry="17" fill="#27baff" />
+
+					<circle cx="57" cy="265" r="7" fill="#d9f5ff" />
+				</g>
+
+				<!-- RIGHT ARM -->
+				<g class="right-arm">
+					<rect x="225" y="160" width="35" height="100" rx="16" fill="#71869b" />
+
+					<ellipse cx="242" cy="265" rx="22" ry="17" fill="#27baff" />
+
+					<circle cx="242" cy="265" r="7" fill="#d9f5ff" />
+				</g>
+
+				<!-- HEAD -->
+				<rect x="75" y="45" width="150" height="115" rx="30" fill="#268fda" stroke="#8edfff" stroke-width="5" />
+
+				<!-- EARS -->
+				<rect x="60" y="85" width="18" height="35" rx="8" fill="#9daec0" />
+
+				<rect x="222" y="85" width="18" height="35" rx="8" fill="#9daec0" />
+
+				<!-- EYES -->
+				<circle class="eyes" cx="115" cy="95" r="13" fill="#00eaff" />
+
+				<circle class="eyes" cx="185" cy="95" r="13" fill="#00eaff" />
+
+				<!-- SMILE -->
+				<path d="M115 125 Q150 155 185 125" fill="none" stroke="#ffdd33" stroke-width="7"
+					stroke-linecap="round" />
+
+				<!-- NECK -->
+				<rect x="130" y="160" width="40" height="20" rx="6" fill="#9daec0" />
+
+				<!-- BODY -->
+				<rect x="85" y="175" width="130" height="125" rx="20" fill="#52677d" stroke="#91b7d5"
+					stroke-width="4" />
+
+				<!-- CHEST PANEL -->
+				<rect x="110" y="195" width="80" height="65" rx="10" fill="#152c49" stroke="#27baff" stroke-width="3" />
+
+				<!-- CONTROL LIGHTS -->
+				<circle cx="130" cy="215" r="7" fill="#ff4444" />
+
+				<circle cx="150" cy="215" r="7" fill="#ffdd33" />
+
+				<circle cx="170" cy="215" r="7" fill="#22ff99" />
+
+				<!-- CHEST SCREEN -->
+				<rect x="125" y="235" width="50" height="12" rx="5" fill="#27baff" />
+
+				<!-- LEGS -->
+				<g class="legs">
+
+					<rect x="105" y="295" width="32" height="65" rx="12" fill="#8fa5b9" />
+
+					<rect x="163" y="295" width="32" height="65" rx="12" fill="#8fa5b9" />
+
+					<!-- FEET -->
+					<ellipse cx="120" cy="365" rx="28" ry="15" fill="#167bc1" />
+
+					<ellipse cx="180" cy="365" rx="28" ry="15" fill="#167bc1" />
+
+				</g>
+
+			</g>
+
+		</svg>
+
+		<!-- PLATFORM -->
+		<div class="platform"></div>
+
+		<footer>
+			Powered by CSS Animations | RoboBounce 2026
+		</footer>
+
+	</body>
+
+</html>

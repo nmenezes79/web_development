@@ -1,0 +1,162 @@
+/* 1. Reset */
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+/* 2. Body */
+body {
+	background: #07152e;
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	font-family: Arial, sans-serif;
+	color: white;
+	overflow: hidden;
+}
+
+/* 3. Heading */
+h1 {
+	color: #45caff;
+	font-size: 38px;
+	letter-spacing: 4px;
+	margin-bottom: 15px;
+	text-shadow: 0 0 15px #00aaff;
+}
+
+p {
+	color: #a9c8e8;
+	margin-bottom: 25px;
+}
+
+/* 4. Robot SVG */
+.robot {
+	width: 300px;
+	height: 420px;
+	overflow: visible;
+}
+
+/* 5. Robot Bounce */
+.bounce {
+	animation: bounce 1.2s ease-in-out infinite;
+}
+
+@keyframes bounce {
+
+	0%,
+	100% {
+		transform: translateY(0);
+	}
+
+	50% {
+		transform: translateY(-25px);
+	}
+}
+
+/* 6. Eye Animation */
+.eyes {
+	transform-box: fill-box;
+	transform-origin: center;
+	animation: eyePulse 2s ease-in-out infinite;
+}
+
+@keyframes eyePulse {
+
+	0%,
+	100% {
+		transform: scale(1);
+		fill: #00eaff;
+	}
+
+	50% {
+		transform: scale(1.3);
+		fill: #ffffff;
+	}
+}
+
+/* 7. Left Arm */
+.left-arm {
+	transform-box: fill-box;
+	transform-origin: 90% 15%;
+	animation: leftSwing 1s ease-in-out infinite alternate;
+}
+
+@keyframes leftSwing {
+	from {
+		transform: rotate(-25deg);
+	}
+
+	to {
+		transform: rotate(25deg);
+	}
+}
+
+/* 8. Right Arm */
+.right-arm {
+	transform-box: fill-box;
+	transform-origin: 10% 15%;
+	animation: rightSwing 1s ease-in-out infinite alternate;
+}
+
+@keyframes rightSwing {
+	from {
+		transform: rotate(25deg);
+	}
+
+	to {
+		transform: rotate(-25deg);
+	}
+}
+
+/* 9. Antenna Blink */
+.antenna-light {
+	animation: blink 0.8s ease-in-out infinite alternate;
+}
+
+@keyframes blink {
+	from {
+		opacity: 0.2;
+	}
+
+	to {
+		opacity: 1;
+	}
+}
+
+/* 10. Legs Dance */
+.legs {
+	transform-box: fill-box;
+	transform-origin: top center;
+	animation: legDance 0.7s ease-in-out infinite alternate;
+}
+
+@keyframes legDance {
+	from {
+		transform: rotate(-5deg);
+	}
+
+	to {
+		transform: rotate(5deg);
+	}
+}
+
+/* 11. Platform */
+.platform {
+	width: 280px;
+	height: 18px;
+	background: #0875c9;
+	border-radius: 50%;
+	box-shadow: 0 0 20px #00aaff,
+		0 0 40px #0077ff;
+	margin-top: -5px;
+}
+
+/* 12. Footer */
+footer {
+	margin-top: 30px;
+	color: #5b9fc9;
+	font-size: 13px;
+}
