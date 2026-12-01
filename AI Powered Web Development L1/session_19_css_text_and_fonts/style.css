@@ -1,0 +1,73 @@
+/* universal selector */
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+/* element selector */
+body {
+	background-color: #fef6e4;
+	font-family: Georgia, serif;
+	padding: 50px 20px;
+}
+
+h1 {
+	font-family: cursive;
+	font-size: 48px;
+	color: #1a4480;
+	text-align: center;
+	text-shadow: 2px 2px 4px #ffba08;
+	letter-spacing: 2px;
+	margin-bottom: 8px;
+}
+
+/* class selector */
+.subtitle {
+	font-size: 22px;
+	color: #6a4c93;
+	text-align: center;
+	font-style: italic;
+	font-weight: normal;
+	margin-bottom: 30px;
+}
+
+.poem {
+	font-size: 22px;
+	color: #333333;
+	text-align: center;
+	line-height: 1.9;
+	max-width: 600px;
+	margin: 0 auto;
+}
+
+.poem p {
+	margin: 10px 0;
+}
+
+.quote {
+	max-width: 540px;
+	margin: 50px auto 0;
+	background-color: #ffffff;
+	padding: 30px 35px;
+	border-left: 6px solid #f9d423;
+	border-radius: 10px;
+	box-shadow: 4px 4px 12px #aaa;
+	text-align: center;
+	font-family: cursive;
+	font-style: italic;
+	letter-spacing: 1px;
+	line-height: 1.6;
+	color: #1a4480;
+}
+
+.quote .author {
+	display: block;
+	margin-top: 15px;
+	font-style: normal;
+	font-size: 13px;
+	color: #6a4c93;
+	text-transform: uppercase;
+	letter-spacing: 4px;
+	text-decoration: overline;
+}
