@@ -1,0 +1,46 @@
+body {
+	font-family: sans-serif;
+	text-align: center;
+	background-color: #f3f4f6;
+	color: #333;
+}
+
+h1 {
+	color: #6d28d9;
+}
+
+.container {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 30px;
+	max-width: 550px;
+	margin: 0 auto;
+}
+
+h4 {
+	font-size: 28px;
+}
+
+.box {
+	width: 250px;
+	padding: 40px 10px;
+	border-radius: 12px;
+}
+
+.happy {
+	background: linear-gradient(#ffd54f, #ff8f00);
+}
+
+.calm {
+	background: linear-gradient(#b3e5fc, #a5d6a7);
+}
+
+.excited {
+	background: linear-gradient(#7b1fa2, #e91e63);
+}
+
+.cozy {
+	background: linear-gradient(#ffccbc, #bf360c);
+}
+
+
