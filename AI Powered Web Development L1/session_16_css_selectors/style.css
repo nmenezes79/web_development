@@ -1,0 +1,56 @@
+body {
+	font-family: sans-serif;
+	background-color: #2c3e50;
+	margin: 0;
+	padding: 0;
+}
+
+h1, h2 {
+	margin: 0;
+}
+
+p {
+	font-size: 15px;
+	line-height: 1.6;
+}
+
+#page-header {
+	background-color: #1a1a3e;
+	color: #ffd700;
+	text-align: center;
+	padding: 25px;
+	border-bottom: 3px solid #ffd700;
+}
+
+#page-header p {
+	color: #a0a0cc;
+	font-style: italic;
+}
+
+.game-card {
+	max-width: 720px;
+	margin: 20px auto;
+	background-color: #1a1a3e;
+	padding: 20px;
+	border-radius: 10px;
+	border-left: 4px solid #4a4aaa;
+	color: #fff;
+}
+
+.game-card h2 {
+	color: #87ceeb;
+}
+
+.game-card p {
+	color: #b0b0b0;
+}
+
+.game-card img {
+	width: 100%;
+	height: 400px;
+	object-fit: cover;
+	border-radius: 6px;
+	margin-bottom: 12px;
+}
+
+/* featured */
